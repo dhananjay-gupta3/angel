@@ -435,10 +435,10 @@ export default function ResumeBuilder() {
     if (active && payload && payload.length) {
       return (
         <div className="rounded-lg bg-white dark:bg-slate-900 border border-gray-200 dark:border-slate-600 p-3 shadow-lg">
-          <p className="text-sm font-semibold text-gray-900 dark:text-white">
+          <p className="text-sm font-semibold text-gray-900 dark:text-slate-500">
             {payload[0].payload.name}
           </p>
-          <p className="text-sm text-gray-600 dark:text-slate-300">
+          <p className="text-sm text-gray-600 dark:text-slate-500">
             Level:{" "}
             <span className="font-bold text-sky-600 dark:text-sky-400">
               {payload[0].value.toFixed(1)}/10
@@ -922,10 +922,7 @@ export default function ResumeBuilder() {
                           stroke={isDarkMode ? "#64748b" : "#94a3b8"}
                           axisLine={false}
                           tickLine={false}
-                          tick={{
-                            fontSize: 12,
-                            fill: isDarkMode ? "#94a3b8" : "#475569",
-                          }}
+                          tick={false}
                         />
                         <YAxis
                           dataKey="name"
